@@ -1,0 +1,12 @@
+.todo-list {
+  width: 100%;
+}
+
+.todo-list-empty {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--color-text-muted);
+  background-color: var(--glass-bg);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+}
